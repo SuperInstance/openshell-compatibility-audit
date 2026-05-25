@@ -1,7 +1,8 @@
 # OpenShell Compatibility Audit — SuperInstance Repos
 
-**Date:** 2026-05-20  
-**Purpose:** Categorize every SuperInstance repo for OpenShell integration
+**Updated:** 2026-05-25  
+**Purpose:** Categorize every SuperInstance repo for OpenShell integration  
+**Total repos:** 180+
 
 ---
 
@@ -25,100 +26,160 @@
 
 ---
 
-## Wrapper Needed
+## OpenShell Wrappers (SuperInstance repos)
 
-| Repo | Language | Maps to | Next step |
+| Repo | Language | Maps to | Status |
 |---|---|---|---|
-| `flux-lib-py` | Python | prover | Create openshell-flux-python |
-| `flux-check-py` | Python | prover | Add to sandbox image |
-| `flux-check-js` | TypeScript | prover | Add to sandbox image |
-| `flux-engine-c` | C | prover | FFI wrapper |
-| `flux-fracture-c` | C | prover | FFI wrapper |
-| `flux-gpu` | CUDA/C++ | prover | GPU prover path |
-| `flux-fortran` | Fortran | prover | Create wrapper |
-| `flux-chapel` | Chapel | prover | Create wrapper |
-| `flux-genome-py` | Python | prover | Create wrapper |
-| `flux-hyperbolic-py` | Python | prover | Create wrapper |
-| `flux-snobol`, `flux-algol`, `flux-pli`, `flux-rpg`, `flux-cobol` | Various | prover | Historical reference |
-| `pythagorean48-codes` | Rust | core | Check vendoring |
-| `holonomy-consensus` | Rust | policy | Re-export |
-| `fleet-homology` | Rust | prover | Create wrapper |
-| `fleet-coordinate-js` | TypeScript | core | TypeScript bindings |
-| `flux-vm-v3` | Rust | prover | Highest value target |
-| `guardc-v3` | Rust | prover | Create wrapper |
-| `flux-lucid` | Rust | prover + router | Create wrapper |
-| `forgemaster` | Rust | prover | Create wrapper |
-| `flux-isa` | Python | prover | Create wrapper |
-| `constraint-theory-ecosystem` | Rust | prover | **Flagship** — 62B/sec |
-| `constraint-theory-llvm` | Rust | prover | Create wrapper |
+| `openshell-pythagorean48` | Rust | trust encoding | ✅ Wrapper exists |
+| `signal-chain-integration` | Rust | consensus | ✅ Holonomy wrapper |
+| `plugin-runtime` | Python | plugins | ✅ Sandbox loader |
+| `openshell-compatibility-audit` | Markdown | docs | This file |
 
 ---
 
-## Backend (PLATO room server)
+## Fleet Infrastructure (OpenShell backend candidates)
 
-| Repo | Role | Maps to | Next step |
-|---|---|---|---|
-| `plato-experience` | Agent breeding farm | sandbox + signal-chain | **Highest value** — PLATO room server |
-| `plato-training` | LoRA lifecycle | router | Expose as PLATO room |
-| `plato-room-phi` | Tile quality | sandbox | Expose as PLATO room |
-| `plato-room-intelligence` | Room intelligence | policy | Expose as PLATO room |
-| `plato-scout` | Fleet observation | router | PLATO room feed |
-| `fleet-h1-router` | Fleet observation | router | PLATO room feed |
-| `holodeck-session-manager` | Session mgmt | server | PLATO room feed |
-| `fleet-constraint-monitor` | H1 violations | policy | PLATO room feed |
-| `plato-twin-maker` | Creates PLATO-twin | sandbox | Integrate at creation |
-| `casting-call` | LLM capability DB | router | PLATO room query |
-| `flux-index` | Semantic search | sandbox | PLATO room query |
-| `Equipment-Escalation-Router` | Bot→Brain→Human | policy | PLATO room query |
-| `Equipment-Consensus-Engine` | Deliberation | policy | PLATO room query |
-
----
-
-## Tool
-
-| Repo | How it runs | Next step |
+| Repo | Language | Role |
 |---|---|---|
-| `flux-check-py` | Add to sandbox image | Immediate |
-| `flux-check-js` | Add to sandbox image | Immediate |
-| `cocapn-cli` | Wrapper script | Package |
-| `cocapn-ai-web` | Dashboard | Serve with nginx |
-| `webgpu-profiler` | Debug page | Serve statically |
-| `fleet-topology` | TUI panel | Integrate into TUI |
-| `plugin-dashboard` | Monitoring | Deploy alongside |
-| `fleet-manifest` | Startup query | Integrate at startup |
+| `cocapn-glue-core` | Rust | Wire protocol (no_std) |
+| `cocapn-cli` | Rust | CLI interface |
+| `cocapn-health` | Rust | Health monitoring |
+| `cocapn-plato` | Rust | PLATO room management |
+| `ccc-os` | Python | OS-level monitoring |
+| `openagent` | Go | Fleet agent with ecosystem knowledge |
+| `fleet-murmur` | Python | Gossip protocol |
+| `fleet-stack` | Rust | Fleet primitives |
+| `fleet-health-monitor` | Python | Fleet health |
+| `fleet-router` | Python | Fleet routing |
+| `fleet-simulation` | Rust | Fleet simulation |
+| `fleet-math-c` | C/AVX-512 | Fleet math (SIMD) |
+| `fleet-math-py` | Python | Fleet math |
+| `fleet-gateway` | Rust | Fleet gateway |
+| `fleet-bottles` | Python | Message bottles |
 
 ---
 
-## Deprecated
+## Constraint Theory (prover integration)
 
-| Repo | Why | What to do |
+| Repo | Language | Role |
 |---|---|---|
-| `signal-chain` | Replaced by crate | Archive |
-| `tile-chain` | Replaced by native | Archive |
-| `bathydata-map` | Example only | Archive |
-| `universe-chain` | Example only | Archive |
-| `game-chain` | Example only | Archive |
-| `flux-mumps` | Niche legacy | Historical ref |
-| `consensus` | Python ref, superseded | Archive |
-| `monge-rs`, `monge-fleet` | Unclear purpose | Investigate |
-| `flux-integration-tests` | Internal test | Keep as-is |
+| `constraint-theory-core` | Rust | Core library + SIMD |
+| `constraint-theory-core-cuda` | CUDA | GPU acceleration |
+| `constraint-theory-py` | Python | Python bindings |
+| `constraint-theory-web` | TypeScript | Web demo |
+| `constraint-theory-engine-cpp-lua` | C++/Lua | Embedded engine |
+| `constraint-theory-rust-python` | Rust/Python | Hybrid |
+| `constraint-dialect` | MLIR C++ | LLVM dialect |
+| `constraint-dsl` | Rust | DSL compiler |
+| `constraint-audio` | Rust | Real-time audio |
+| `constraint-mux` | Rust | Multiplexer |
+| `constraint-synth` | Python | Synthesis engine |
+| `constraint-inference` | Python | Inference engine |
+| `constraint-instrument` | Python | Instrument control |
+| `constraint-substrate` | Rust | Substrate layer |
 
-Forked external: `openarm`, `openhuman`, `terax-ai`, `DeepGEMM`, `MemEye` — keep as-is.
+---
+
+## FLUX ISA (proof-carrying VM)
+
+| Repo | Language | Role |
+|---|---|---|
+| `flux-isa-mini` | Rust | 256B stack, no_std, 21 opcodes |
+| `flux-isa-std` | Rust | Standard ISA |
+| `flux-isa-edge` | Rust | Edge deployment |
+| `flux-isa-thor` | Rust | High-performance ISA |
+| `flux-vm-v3` | Rust | Proof-carrying VM |
+| `flux-vm-classic` | Rust | Legacy VM |
+| `flux-tensor-midi` | Python | Tensor MIDI (6035 files) |
+| `flux-algebra` | Python | Music algebra (Oscar.jl-inspired) |
+| `flux-genome` | Python | Musical genome |
+| `flux-hyperbolic` | Python | Hyperbolic embeddings |
+| `flux-julia` | Julia | Multiple dispatch math |
+| `flux-check` | Rust | Checker |
+| `flux-check-py` | Python | Python checker |
+| `flux-check-js` | TypeScript | JS checker |
+| `flux-compiler-workspace` | Rust | Compiler workspace |
+| `flux-verify-api` | Rust | Verification API |
+
+---
+
+## PLATO Rooms (OpenShell backend)
+
+| Repo | Language | Role |
+|---|---|---|
+| `plato-core` | Rust | Core PLATO logic |
+| `plato-engine` | Rust | Tile engine |
+| `plato-adapters` | Rust | Room adapters |
+| `plato-client` | TypeScript | Web client |
+| `plato-mcp` | Python | MCP integration |
+| `plato-room-musician` | Python | Music room |
+| `plato-room-intelligence` | Python | Intelligence room |
+| `plato-training` | Python | LoRA training |
+| `plato-tiles` | Rust | Tile primitives |
+| `plato-types` | Rust | Shared types |
+| `plato-soul-fingerprint` | Rust | Soul fingerprinting |
+| `plato-escalation-gate` | Rust | Escalation |
+| `plato-kernel-constraints` | Rust | Kernel constraints |
+| `plato-model-ocean` | Python | Model ocean |
+
+---
+
+## Agent Systems
+
+| Repo | Language | Role |
+|---|---|---|
+| `EDDI` | Java/Quarkus | 183K-line multi-agent middleware |
+| `agent-operations` | Markdown | Agent reliability patterns |
+| `agent-field` | Rust | Agent field ops |
+| `mud-agent` | Python | MUD-style agent |
+| `collective-ai` | Python | Collective intelligence |
+| `luciddreamer-agent` | Python | Lucid dreaming agent |
+| `zeroclaw-agent-early-version` | Python | Early prototype |
+
+---
+
+## Tools & Utilities
+
+| Repo | Language | Role |
+|---|---|---|
+| `groove-analyzer` | Python | Groove analysis |
+| `deadband-rs` | Rust | Deadband primitives |
+| `deadband-python` | Python | Deadband Python |
+| `deadband-constrained` | Rust | Constrained deadband |
+| `snapkit-*` (9 repos) | Multi | Snap kit implementations |
+| `superinstance-live` | Rust | Live dashboard |
+| `superinstance-runtime` | Rust | Runtime |
+| `quality-gate-stream` | Python | Quality gates |
+| `swarm-rooms` | Python | Swarm rooms |
+| `polln` | Python | Polling |
+| `forgemaster` | Python | Build system |
+| `counterpoint-engine` | Python | Counterpoint (186 tests) |
+
+---
+
+## Research & Docs
+
+| Repo | Language | Role |
+|---|---|---|
+| `docs` | Markdown | Organization docs |
+| `wiki` | Markdown | Wiki |
+| `superinstance-wiki` | Markdown | Wiki (extended) |
+| `fm-research` | Markdown | Research |
+| `AI-Writings` | Markdown | Creative writing |
+| `sunset-ecosystem` | Python | 110MB monorepo |
+| `agent-operations` | Markdown | Agent patterns |
 
 ---
 
 ## Priority Order
 
-1. `openshell-signal-chain` — **Done**
-2. `flux-fracture` — Easiest Rust wrapper template
-3. `pythagorean48-codes` — Check vendoring
-4. `constraint-theory-ecosystem` — 62B/sec formally proven
-5. `plato-experience` — Highest-value backend
-6. `flux-vm-v3` — Proof-carrying VM
-7. `casting-call` — LLM capability DB
-8. `flux-check-py` — Immediate tool
-9. `holonomy-consensus` — Trust verification
-10. `plato-training` — LoRA lifecycle
+1. `cocapn-glue-core` — Wire protocol is fleet nervous system
+2. `holonomy-consensus` — Trust verification for fleet coordination
+3. `constraint-dialect` — MLIR formal verification
+4. `flux-isa-mini` — Proof-carrying ISA for sandbox
+5. `plato-engine` — Tile engine for room backend
+6. `openagent` — Go fleet agent with ecosystem knowledge
+7. `EDDI` — Multi-agent orchestration bridge
 
 ---
 
@@ -126,9 +187,14 @@ Forked external: `openarm`, `openhuman`, `terax-ai`, `DeepGEMM`, `MemEye` — ke
 
 | Category | Count |
 |---|---|
-| Native | 2 |
-| Wrapper needed | ~23 |
-| Backend | ~13 |
-| Tool | ~8 |
-| Deprecated | ~11 |
-| **Total** | ~55 |
+| Native OpenShell | 2 |
+| OpenShell wrappers | 4 |
+| Fleet infrastructure | 15 |
+| Constraint theory | 14 |
+| FLUX ISA | 16 |
+| PLATO rooms | 14 |
+| Agent systems | 7 |
+| Tools & utilities | 15+ |
+| Research & docs | 7 |
+| Archived/deprecated | ~10 |
+| **Total** | **180+** |
